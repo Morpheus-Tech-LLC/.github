@@ -1,4 +1,7 @@
-# Morpheus Tech
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Morpheus Tech: putting people's information back in their own hands." width="100%">
+</picture>
 
 Morpheus Tech exists to put people's information back in their own hands.
 
@@ -7,13 +10,33 @@ software works, not an exception.
 
 ## What we make
 
-**[Morpheus Tech Lab](https://lab.morpheustech.net)** is our open-source work on
-cellular automata, math engines and simulation, built in the open with the
-community.
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://lab.morpheustech.net"><img src="assets/lab-cube.png" alt="Morpheus Tech Lab" width="120"></a>
+    </td>
+    <td valign="middle">
+      <b><a href="https://lab.morpheustech.net">Morpheus Tech Lab</a></b> is our open-source work on
+      cellular automata, math engines and simulation, built in the open with the community.
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <img src="assets/aquila-logo.png" alt="Aquila" width="180">
+    </td>
+    <td valign="middle">
+      <b>Aquila</b> is one home for the records of your life and work: ordinary files on your own
+      disk, bought once and owned outright. Search everything at once, and link anything to
+      anything else. It runs on your own computer. <i>Coming in 2027.</i>
+    </td>
+  </tr>
+</table>
 
-**Aquila** is one home for the records of your life and work: ordinary files on
-your own disk, bought once and owned outright. Search everything at once, and
-link anything to anything else. It runs on your own computer. *Coming in 2027.*
+<!-- Lab demo: once assets/lab-demo.gif exists, delete this line and the closing line below the image.
+<p align="center">
+  <a href="https://lab.morpheustech.net"><img src="assets/lab-demo.gif" alt="A Game of Life run in Morpheus Tech Lab" width="100%"></a>
+</p>
+-->
 
 ## What we believe
 
